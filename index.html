@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAFCollection</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#0F172A] font-sans overflow-x-hidden">
+
+<!-- Navbar -->
+<header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/80 border-b border-slate-200 shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <h1 class="text-2xl font-black tracking-wide text-[#3B82F6]">
+      FAFCollection
+    </h1>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#475569]">
+      <a href="#benefit" class="hover:text-[#3B82F6] transition">Benefit</a>
+      <a href="#produk" class="hover:text-[#3B82F6] transition">Produk</a>
+      <a href="#testimoni" class="hover:text-[#3B82F6] transition">Testimoni</a>
+      <a href="#contact" class="hover:text-[#3B82F6] transition">Contact</a>
+    </nav>
+
+    <a 
+      href="#contact"
+      class="bg-[#3B82F6] text-white px-5 py-2 rounded-full font-bold hover:scale-105 transition inline-flex items-center justify-center"
+    >
+      Konsultasi
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="relative min-h-screen flex items-center pt-28">
+
+  <div class="absolute inset-0 bg-gradient-to-br from-blue-100 via-cyan-50 to-sky-100"></div>
+
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center relative z-10">
+
+    <div>
+
+      <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2 rounded-full text-sm text-[#3B82F6] mb-6">
+        🔥 Konveksi Fashion Modern Indonesia
+      </div>
+
+      <h1 class="text-5xl lg:text-7xl font-black leading-tight mb-6 text-[#0F172A]">
+        Konveksi Celana
+        <span class="block text-[#3B82F6]">
+          Premium Untuk
+        </span>
+        Brand Fashion Anda
+      </h1>
+
+      <p class="text-[#475569] text-lg leading-relaxed mb-8 max-w-xl">
+        FAFCollection membantu Anda membangun brand fashion dengan produksi celana berkualitas premium, desain modern, dan proses cepat.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mb-10">
+
+        <a 
+          href="#contact"
+          class="bg-[#3B82F6] text-white px-8 py-4 rounded-2xl font-black text-lg hover:scale-105 transition shadow-[0_20px_60px_rgba(59,130,246,0.45)] inline-flex items-center justify-center"
+        >
+          Bangun Brand Fashion Sekarang
+        </a>
+
+        <a 
+          href="#produk"
+          class="border border-slate-300 px-8 py-4 rounded-2xl font-semibold hover:bg-slate-100 transition inline-flex items-center justify-center"
+        >
+          Lihat Catalog
+        </a>
+
+      </div>
+
+      <div class="grid grid-cols-3 gap-4 max-w-lg">
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 text-center">
+          <h3 class="text-2xl font-black text-[#3B82F6]">5K+</h3>
+          <p class="text-sm text-[#64748B] mt-1">Produk Diproduksi</p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 text-center">
+          <h3 class="text-2xl font-black text-[#3B82F6]">24/7</h3>
+          <p class="text-sm text-[#64748B] mt-1">Fast Response</p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 text-center">
+          <h3 class="text-2xl font-black text-[#3B82F6]">100%</h3>
+          <p class="text-sm text-[#64748B] mt-1">Quality Control</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="relative">
+
+      <div class="absolute -top-10 -left-10 w-40 h-40 bg-[#3B82F6]/20 blur-3xl rounded-full"></div>
+
+      <div class="bg-white border border-slate-200 rounded-[40px] p-6 shadow-2xl">
+
+        <img
+          src="img/hero.jpg"
+          alt="FAFCollection"
+          class="rounded-[30px] h-[600px] w-full object-cover object-center hover:scale-[1.02] transition duration-700"
+        >
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Benefit -->
+<section id="benefit" class="py-28 bg-[#EEF2FF]">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <h2 class="text-4xl font-black mb-5">
+        Benefit Produksi di
+        <span class="text-[#3B82F6]">FAFCollection</span>
+      </h2>
+
+      <p class="text-[#64748B] text-lg">
+        Semua kebutuhan produksi fashion Anda ditangani dengan profesional.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+        <div class="text-5xl mb-5">✨</div>
+        <h3 class="text-2xl font-bold mb-3">Premium Quality</h3>
+        <p class="text-[#64748B] leading-relaxed">
+          Menggunakan bahan pilihan dengan jahitan rapi dan detail premium untuk brand fashion Anda.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+        <div class="text-5xl mb-5">🎨</div>
+        <h3 class="text-2xl font-bold mb-3">Custom Design</h3>
+        <p class="text-[#64748B] leading-relaxed">
+          Bebas request model, warna, size, label, dan desain sesuai kebutuhan brand.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+        <div class="text-5xl mb-5">⚡</div>
+        <h3 class="text-2xl font-bold mb-3">Fast Production</h3>
+        <p class="text-[#64748B] leading-relaxed">
+          Proses produksi cepat dengan quality control ketat di setiap tahap.
+        </p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+        <div class="text-5xl mb-5">📦</div>
+        <h3 class="text-2xl font-bold mb-3">MOQ Flexible</h3>
+        <p class="text-[#64748B] leading-relaxed">
+          Bisa produksi mulai dari skala kecil hingga partai besar.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Reasons -->
+<section class="py-28 bg-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-black mb-4">
+        Kenapa Banyak Brand Pilih
+        <span class="text-[#3B82F6]">FAFCollection?</span>
+      </h2>
+
+      <p class="text-[#64748B] text-lg">
+        Kami membantu brand fashion berkembang dengan produksi yang profesional.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <div class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-6 flex items-start gap-4 hover:-translate-y-1 transition">
+        <div class="w-12 h-12 rounded-2xl bg-[#3B82F6] text-white flex items-center justify-center text-xl font-bold">
+          ✓
+        </div>
+        <p class="text-lg text-[#334155] leading-relaxed font-medium">
+          Berpengalaman menangani berbagai brand fashion lokal
+        </p>
+      </div>
+
+      <div class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-6 flex items-start gap-4 hover:-translate-y-1 transition">
+        <div class="w-12 h-12 rounded-2xl bg-[#3B82F6] text-white flex items-center justify-center text-xl font-bold">
+          ✓
+        </div>
+        <p class="text-lg text-[#334155] leading-relaxed font-medium">
+          Harga kompetitif dengan kualitas premium
+        </p>
+      </div>
+
+      <div class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-6 flex items-start gap-4 hover:-translate-y-1 transition">
+        <div class="w-12 h-12 rounded-2xl bg-[#3B82F6] text-white flex items-center justify-center text-xl font-bold">
+          ✓
+        </div>
+        <p class="text-lg text-[#334155] leading-relaxed font-medium">
+          Tim fast response &amp; konsultasi gratis
+        </p>
+      </div>
+
+      <div class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-6 flex items-start gap-4 hover:-translate-y-1 transition">
+        <div class="w-12 h-12 rounded-2xl bg-[#3B82F6] text-white flex items-center justify-center text-xl font-bold">
+          ✓
+        </div>
+        <p class="text-lg text-[#334155] leading-relaxed font-medium">
+          Desain modern dan mengikuti trend fashion
+        </p>
+      </div>
+
+      <div class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-6 flex items-start gap-4 hover:-translate-y-1 transition md:col-span-2">
+        <div class="w-12 h-12 rounded-2xl bg-[#3B82F6] text-white flex items-center justify-center text-xl font-bold">
+          ✓
+        </div>
+        <p class="text-lg text-[#334155] leading-relaxed font-medium">
+          Bisa custom label, hangtag, dan packaging
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Produk -->
+<section id="produk" class="py-28">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-black mb-4">
+        Catalog Produk
+      </h2>
+
+      <p class="text-[#64748B] text-lg">
+        Berbagai model celana modern untuk brand Anda.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Produk 1 -->
+      <div class="group overflow-hidden bg-white border border-slate-200 rounded-[30px]">
+        <div class="overflow-hidden">
+          <img
+            src="img/1.jpg"
+            alt="Tracpants"
+            class="h-[380px] w-full object-cover group-hover:scale-110 transition duration-500"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Tracpants</h3>
+          <p class="text-[#64748B] mb-5">
+            Celana trackpants nyaman dengan bahan adem dan desain sporty, dilengkapi resleting bawah untuk tampilan lebih keren dan praktis.
+          </p>
+          <a 
+            href="https://wa.me/6285723647565?text=Halo%20FAFCollection,%20saya%20ingin%20tanya%20detail%20produk%20Tracpants"
+            target="_blank"
+            class="w-full bg-[#3B82F6] text-white py-3 rounded-xl font-bold hover:scale-[1.02] transition inline-flex items-center justify-center"
+          >
+            Tanya Detail
+          </a>
+        </div>
+      </div>
+
+      <!-- Produk 2 -->
+      <div class="group overflow-hidden bg-white border border-slate-200 rounded-[30px]">
+        <div class="overflow-hidden">
+          <img
+            src="img/2.jpg"
+            alt="Jala Jogger Pants"
+            class="h-[380px] w-full object-cover group-hover:scale-110 transition duration-500"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Jala Jogger Pants</h3>
+          <p class="text-[#64748B] mb-5">
+            Celana jogger stylish dengan bahan nyaman dan fit modern, cocok untuk aktivitas harian maupun outfit casual sporty.
+          </p>
+          <a 
+            href="https://wa.me/6285723647565?text=Halo%20FAFCollection,%20saya%20ingin%20tanya%20detail%20produk%20Jala+Jogger+Pants"
+            target="_blank"
+            class="w-full bg-[#3B82F6] text-white py-3 rounded-xl font-bold hover:scale-[1.02] transition inline-flex items-center justify-center"
+          >
+            Tanya Detail
+          </a>
+        </div>
+      </div>
+
+      <!-- Produk 3 -->
+      <div class="group overflow-hidden bg-white border border-slate-200 rounded-[30px]">
+        <div class="overflow-hidden">
+          <img
+            src="img/3.jpg"
+            alt="Training Basic"
+            class="h-[380px] w-full object-cover group-hover:scale-110 transition duration-500"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Training Basic</h3>
+          <p class="text-[#64748B] mb-5">
+            Celana training basic nyaman dengan desain simpel dan bahan adem, cocok untuk olahraga dan aktivitas sehari-hari.
+          </p>
+          <a 
+            href="https://wa.me/6285723647565?text=Halo%20FAFCollection,%20saya%20ingin%20tanya%20detail%20produk%20Training+Basic"
+            target="_blank"
+            class="w-full bg-[#3B82F6] text-white py-3 rounded-xl font-bold hover:scale-[1.02] transition inline-flex items-center justify-center"
+          >
+            Tanya Detail
+          </a>
+        </div>
+      </div>
+
+      <!-- Produk 4 -->
+      <div class="group overflow-hidden bg-white border border-slate-200 rounded-[30px]">
+        <div class="overflow-hidden">
+          <img
+            src="img/4.jpg"
+            alt="Jogger Pants"
+            class="h-[380px] w-full object-cover group-hover:scale-110 transition duration-500"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Jogger Pants</h3>
+          <p class="text-[#64748B] mb-5">
+            Celana jogger nyaman dengan desain modern dan fit stylish, cocok untuk aktivitas harian maupun gaya casual sporty.
+          </p>
+          <a 
+            href="https://wa.me/6285723647565?text=Halo%20FAFCollection,%20saya%20ingin%20tanya%20detail%20produk%20Jogger+Pants"
+            target="_blank"
+            class="w-full bg-[#3B82F6] text-white py-3 rounded-xl font-bold hover:scale-[1.02] transition inline-flex items-center justify-center"
+          >
+            Tanya Detail
+          </a>
+        </div>
+      </div>
+
+      <!-- Produk 5 -->
+      <div class="group overflow-hidden bg-white border border-slate-200 rounded-[30px]">
+        <div class="overflow-hidden">
+          <img
+            src="img/5.jpg"
+            alt="Sweatpants"
+            class="h-[380px] w-full object-cover group-hover:scale-110 transition duration-500"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Sweatpants</h3>
+          <p class="text-[#64748B] mb-5">
+            Celana sweatpants dengan bahan nyaman dan lembut, cocok untuk santai, olahraga, maupun aktivitas sehari-hari dengan tampilan stylish.
+          </p>
+          <a 
+            href="https://wa.me/6285723647565?text=Halo%20FAFCollection,%20saya%20ingin%20tanya%20detail%20produk%20Sweatpants"
+            target="_blank"
+            class="w-full bg-[#3B82F6] text-white py-3 rounded-xl font-bold hover:scale-[1.02] transition inline-flex items-center justify-center"
+          >
+            Tanya Detail
+          </a>
+        </div>
+      </div>
+
+      <!-- Produk 6 -->
+      <div class="group overflow-hidden bg-white border border-slate-200 rounded-[30px]">
+        <div class="overflow-hidden">
+          <img
+            src="img/6.jpg"
+            alt="Loosepants"
+            class="h-[380px] w-full object-cover group-hover:scale-110 transition duration-500"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Loosepants</h3>
+          <p class="text-[#64748B] mb-5">
+            Celana loosepants dengan potongan longgar dan bahan nyaman, cocok untuk aktivitas sehari-hari dengan gaya santai dan modern.
+          </p>
+          <a 
+            href="https://wa.me/6285723647565?text=Halo%20FAFCollection,%20saya%20ingin%20tanya%20detail%20produk%20Loosepants"
+            target="_blank"
+            class="w-full bg-[#3B82F6] text-white py-3 rounded-xl font-bold hover:scale-[1.02] transition inline-flex items-center justify-center"
+          >
+            Tanya Detail
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Testimoni -->
+<section id="testimoni" class="py-28 bg-[#EEF2FF]">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center max-w-2xl mx-auto mb-16">
+
+      <h2 class="text-4xl font-black mb-5">
+        Testimoni Customer
+      </h2>
+
+      <p class="text-[#64748B] text-lg">
+        Kepercayaan customer adalah prioritas utama kami.
+      </p>
+
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8">
+
+      <div class="bg-white border border-slate-200 rounded-[30px] p-8">
+        <div class="text-yellow-400 text-2xl mb-5">
+          ★★★★★
+        </div>
+        <p class="text-[#475569] leading-relaxed mb-6 text-lg">
+          "Produksi cepat dan hasil jahitan sangat rapi. Recommended buat bangun brand fashion."
+        </p>
+        <div>
+          <h4 class="font-bold text-xl">
+            Reza Sport
+          </h4>
+          <p class="text-[#94A3B8]">
+            Brand Fashion
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-[30px] p-8">
+        <div class="text-yellow-400 text-2xl mb-5">
+          ★★★★★
+        </div>
+        <p class="text-[#475569] leading-relaxed mb-6 text-lg">
+          "Admin responsif dan kualitas bahan premium. Customer kami puas banget."
+        </p>
+        <div>
+          <h4 class="font-bold text-xl">
+            Abud Jaya
+          </h4>
+          <p class="text-[#94A3B8]">
+            Brand Fashion
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-[30px] p-8">
+        <div class="text-yellow-400 text-2xl mb-5">
+          ★★★★★
+        </div>
+        <p class="text-[#475569] leading-relaxed mb-6 text-lg">
+          "Sudah repeat order berkali-kali karena hasilnya konsisten dan profesional."
+        </p>
+        <div>
+          <h4 class="font-bold text-xl">
+            Regano Sport
+          </h4>
+          <p class="text-[#94A3B8]">
+            Brand Fashion
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Testimoni Online Shop -->
+    <div class="grid md:grid-cols-3 gap-8 mt-12">
+
+      <div class="bg-white rounded-[30px] overflow-hidden border border-slate-200 shadow-lg hover:-translate-y-2 transition duration-300">
+        <img
+          src="img/testi1.jpg"
+          alt="Testimoni Online Shop"
+          class="w-full h-full object-cover"
+        >
+      </div>
+
+      <div class="bg-white rounded-[30px] overflow-hidden border border-slate-200 shadow-lg hover:-translate-y-2 transition duration-300">
+        <img
+          src="img/testi2.jpg"
+          alt="Testimoni Online Shop"
+          class="w-full h-full object-cover"
+        >
+      </div>
+
+      <div class="bg-white rounded-[30px] overflow-hidden border border-slate-200 shadow-lg hover:-translate-y-2 transition duration-300">
+        <img
+          src="img/testi3.jpg"
+          alt="Testimoni Online Shop"
+          class="w-full h-full object-cover"
+        >
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Bonus -->
+<section class="py-28 bg-[#EEF2FF]">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-black mb-4">
+        Bonus Khusus Produksi
+      </h2>
+
+      <p class="text-[#64748B] text-lg">
+        Dapatkan bonus eksklusif untuk setiap kerja sama produksi.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white rounded-[30px] p-8 border border-slate-200 shadow-lg relative overflow-hidden">
+        <div class="absolute top-0 right-0 bg-[#3B82F6] text-white px-4 py-2 rounded-bl-2xl font-bold text-sm">
+          FREE
+        </div>
+
+        <div class="text-5xl mb-5">🏷️</div>
+
+        <h3 class="text-2xl font-black mb-3">
+          Free Label Brand
+        </h3>
+
+        <p class="text-[#64748B] text-lg leading-relaxed">
+          Gratis custom label untuk memperkuat identitas brand Anda.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-[30px] p-8 border border-slate-200 shadow-lg relative overflow-hidden scale-105">
+
+        <div class="absolute top-0 right-0 bg-[#0F172A] text-white px-4 py-2 rounded-bl-2xl font-bold text-sm">
+          BEST BONUS
+        </div>
+
+        <div class="text-5xl mb-5">🎨</div>
+
+        <h3 class="text-2xl font-black mb-3">
+          Free Mockup Design
+        </h3>
+
+        <p class="text-[#64748B] text-lg leading-relaxed">
+          Dapat mockup premium untuk kebutuhan branding dan promosi online.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-[30px] p-8 border border-slate-200 shadow-lg relative overflow-hidden">
+
+        <div class="absolute top-0 right-0 bg-[#3B82F6] text-white px-4 py-2 rounded-bl-2xl font-bold text-sm">
+          FREE
+        </div>
+
+        <div class="text-5xl mb-5">📦</div>
+
+        <h3 class="text-2xl font-black mb-3">
+          Free Konsultasi Brand
+        </h3>
+
+        <p class="text-[#64748B] text-lg leading-relaxed">
+          Konsultasi gratis untuk menentukan model dan bahan terbaik.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Urgency -->
+<section class="py-24 bg-gradient-to-r from-[#2563EB] to-[#38BDF8] text-white relative overflow-hidden">
+
+  <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+
+    <div class="inline-flex items-center gap-2 bg-white/20 px-5 py-2 rounded-full mb-6 backdrop-blur-md">
+      🔥 Slot Produksi Terbatas
+    </div>
+
+    <h2 class="text-5xl font-black leading-tight mb-6">
+      Jadwalkan Produksi Brand Anda
+      <span class="block">Sebelum Slot Penuh</span>
+    </h2>
+
+    <p class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed mb-10">
+      Banyak brand fashion sudah bekerja sama dengan FAFCollection.
+      Booking produksi lebih awal agar project Anda diprioritaskan.
+    </p>
+
+    <div class="flex justify-center">
+
+      <a
+        href="https://wa.me/6285723647565"
+        target="_blank"
+        class="bg-white text-[#2563EB] px-10 py-5 rounded-2xl font-black text-lg hover:scale-105 transition inline-flex items-center justify-center shadow-[0_10px_40px_rgba(255,255,255,0.25)]"
+      >
+        Booking &amp; Konsultasi Gratis
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Guarantee -->
+<section class="py-24 bg-white">
+
+  <div class="max-w-5xl mx-auto px-6">
+
+    <div class="bg-gradient-to-r from-[#0F172A] to-[#1E293B] rounded-[40px] p-12 text-white text-center shadow-2xl">
+
+      <div class="text-6xl mb-6">🛡️</div>
+
+      <h2 class="text-4xl font-black mb-6">
+        Garansi Quality Control
+      </h2>
+
+      <p class="text-xl text-slate-300 leading-relaxed max-w-3xl mx-auto mb-10">
+        Semua produk melewati tahap quality control sebelum dikirim.
+        Kami memastikan hasil produksi rapi, nyaman dipakai, dan sesuai request.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-5 text-left">
+
+        <div class="bg-white/10 rounded-2xl p-5 backdrop-blur-md">
+          ✅ Jahitan Rapi
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-5 backdrop-blur-md">
+          ✅ Bahan Premium
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-5 backdrop-blur-md">
+          ✅ QC Sebelum Kirim
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Footer Section -->
+<section id="contact" class="scroll-mt-32">
+  <footer class="py-16 bg-[#0F172A] text-white">
+
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+
+      <div>
+
+        <h2 class="text-5xl font-black mb-6">
+          Siap Bangun Brand Fashion Anda?
+        </h2>
+
+        <p class="text-slate-400 text-lg leading-relaxed mb-8">
+          Konsultasikan kebutuhan produksi fashion Anda sekarang bersama FAFCollection.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+
+          <a 
+            href="https://wa.me/6285723647565" 
+            target="_blank"
+            class="bg-[#3B82F6] text-white px-8 py-4 rounded-2xl font-black hover:scale-105 transition inline-flex items-center justify-center shadow-[0_10px_40px_rgba(59,130,246,0.25)]"
+          >
+            WhatsApp Admin
+          </a>
+
+          <a 
+            href="https://www.instagram.com/fafco.official/" 
+            target="_blank"
+            class="border border-white/20 px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-black transition inline-flex items-center justify-center"
+          >
+            Instagram
+          </a>
+
+          <a 
+            href="https://www.tiktok.com/@fafco.id?is_from_webapp=1&amp;sender_device=pc" 
+            target="_blank"
+            class="border border-white/20 px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-black transition inline-flex items-center justify-center"
+          >
+            TikTok
+          </a>
+
+          <a 
+            href="https://shopee.co.id/fafcollection810" 
+            target="_blank"
+            class="border border-white/20 px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-black transition inline-flex items-center justify-center"
+          >
+            Shopee
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="bg-white text-black rounded-[35px] p-8">
+
+        <h3 class="text-3xl font-black mb-6">
+          FAFCollection
+        </h3>
+
+        <div class="space-y-4 text-lg text-[#475569]">
+
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📍</span>
+            <div>
+              <h4 class="font-bold text-[#0F172A]">Alamat</h4>
+              <p>
+                Jl. Cibangun tengah RT05 RW08, Kelurahan Ciherang Kecamatan Cibeureum, Kota Tasikmalaya, Jawa Barat, Indonesia
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📞</span>
+            <div>
+              <h4 class="font-bold text-[#0F172A]">Customer Service</h4>
+              <p>Fast Response 24/7</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📦</span>
+            <div>
+              <h4 class="font-bold text-[#0F172A]">Layanan</h4>
+              <p>Konveksi Fashion Premium &amp; Custom Brand</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📧</span>
+            <div>
+              <h4 class="font-bold text-[#0F172A]">Email</h4>
+              <p>fafcollection.official@gmail.com</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="max-w-5xl mx-auto px-6 mt-12">
+
+      <div class="bg-yellow-400/10 border border-yellow-400/30 rounded-2xl px-6 py-5 flex items-start gap-4 backdrop-blur-md">
+
+        <div class="text-2xl">
+          ⚠️
+        </div>
+
+        <div>
+          <h4 class="font-bold text-yellow-300 text-lg mb-1">
+            Notice Produksi
+          </h4>
+
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Produksi dilakukan berdasarkan antrean order yang masuk.
+            Untuk mendapatkan jadwal produksi lebih cepat dan prioritas pengerjaan,
+            disarankan melakukan booking lebih awal.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center text-slate-500 mt-16 border-t border-white/10 pt-8">
+      © 2026 FAFCollection — Konveksi Fashion Modern Indonesia.
+    </div>
+
+    <!-- Support -->
+    <div class="mt-5 flex justify-center">
+
+      <div class="flex items-center gap-3 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
+
+        <span class="text-xs uppercase tracking-[3px] text-slate-400">
+          Supported By
+        </span>
+
+        <div class="w-px h-4 bg-white/10"></div>
+
+        <img 
+          src="img/stmik-dci.png"
+          alt="STMIK DCI"
+          class="w-7 h-7 object-contain"
+        >
+
+        <span class="text-sm font-semibold text-white">
+          STMIK DCI
+        </span>
+
+      </div>
+
+    </div>
+
+  </footer>
+</section>
+
+</body>
+</html>
